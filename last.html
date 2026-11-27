@@ -1,0 +1,1017 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tribal Eco Tourism</title>
+
+<style>
+:root {
+  --sage: #829B80;
+  --sage-light: #DCE6D8;
+  --forest: #344C3D;
+  --cream: #F3F0E5;
+  --beige: #B99A73;
+  --brown: #493B32;
+  --white: #FFFFFF;
+  --shadow: 0 8px 24px rgba(42,61,47,.12);
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--brown);
+  line-height: 1.6;
+}
+
+/* HOME */
+
+#home {
+  min-height: 500px;
+  background:
+    linear-gradient(rgba(30,50,35,.45),rgba(30,50,35,.45)),
+    url("./home-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 30px 15px;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem,5vw,4rem);
+  line-height: 1.2;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: var(--sage);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 13px;
+  background: var(--forest);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background: var(--sage);
+}
+
+main {
+  width: min(1100px,94%);
+  margin: auto;
+}
+
+.content-section {
+  padding: 50px 0 20px;
+  scroll-margin-top: 75px;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--forest);
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 30px;
+}
+
+/* CARDS */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding-bottom: 20px;
+  transition: .2s;
+  min-width: 0;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* IMAGE FITTING */
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.card h3 {
+  color: var(--forest);
+  margin: 18px 12px 5px;
+}
+
+.card p {
+  margin: 8px 16px;
+}
+
+.card ul {
+  text-align: left;
+  padding: 0 20px 0 38px;
+  margin: 12px 0;
+}
+
+.tagline {
+  color: #6D8069;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* GUIDES */
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+
+.guide-card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.guide-card h3 {
+  color: var(--forest);
+}
+
+.btn {
+  display: inline-block;
+  border: none;
+  border-radius: 25px;
+  padding: 11px 18px;
+  background: var(--sage);
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--forest);
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* REGISTRATION */
+
+.form-card {
+  max-width: 680px;
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+  color: var(--forest);
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b9c6b5;
+  border-radius: 9px;
+  font-size: 1rem;
+  background: #fcfcf8;
+}
+
+.form-card button {
+  width: 100%;
+}
+
+#receipt {
+  display: none;
+  max-width: 680px;
+  margin: 20px auto;
+  padding: 22px;
+  background: white;
+  border-left: 5px solid var(--sage);
+  border-radius: 12px;
+}
+
+#receipt h3 {
+  color: var(--forest);
+}
+
+/* TOURIST DASHBOARD */
+
+.dashboard {
+  padding: 50px 0 25px;
+  scroll-margin-top: 75px;
+}
+
+.dashboard h2 {
+  text-align: center;
+  color: var(--forest);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 15px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px 12px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  border: 1px solid #e2e8df;
+  cursor: pointer;
+  transition: .2s;
+  min-width: 0;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  background: var(--sage-light);
+}
+
+.stat-card h3 {
+  color: var(--forest);
+  margin: 0;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.stat-card p {
+  color: var(--beige);
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 8px 0 0;
+}
+
+/* TOURIST DETAILS */
+
+#touristDetails {
+  display: none;
+  margin: 30px 0;
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.details-header h2 {
+  color: var(--forest);
+}
+
+.search-box {
+  padding: 11px;
+  border: 1px solid #b9c6b5;
+  border-radius: 8px;
+  width: min(280px,100%);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: var(--forest);
+  color: white;
+}
+
+tr:hover {
+  background: var(--sage-light);
+}
+
+.close-btn {
+  background: #a85d50;
+  color: white;
+  border: none;
+  padding: 9px 17px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 50px;
+  padding: 25px;
+  text-align: center;
+  background: var(--forest);
+  color: white;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:750px) {
+  .card-grid,
+  .guide-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:480px) {
+  .card-grid,
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: 210px;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+
+  nav a {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+
+  #touristDetails {
+    padding: 15px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+
+<header id="home">
+  <div class="hero-content">
+    <h1>Welcome to Tribal Eco Tourism</h1>
+    <p>Explore the beauty of tribal culture, local traditions and nature.</p>
+<p>Discover the breathtaking beauty of eastern ghats, explore unique tribal traditions ,and enjoy unforgettable Eco-friendly travel experience</p>
+    <a class="hero-button" href="#destinations">Explore Destinations</a>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#guides">Guides</a>
+  <a href="#food">Food</a>
+  <a href="#registration">Register</a>
+  <a href="#dashboard">Dashboard</a>
+</nav>
+
+<main>
+
+<!-- TOURIST DESTINATIONS -->
+
+<section id="destinations" class="content-section">
+
+  <h2 class="section-title">Tourist Destinations</h2>
+
+  <p class="intro">
+    Discover beautiful places, peaceful landscapes and memorable
+    experiences in the Eastern Ghats.
+  </p>
+
+  <div class="card-grid">
+
+    <article class="card">
+      <img src="araku.jpg" alt="Araku Valley">
+      <h3>1. Araku Valley</h3>
+      <p class="tagline">A perfect escape into nature's lap.</p>
+      <p>Enjoy misty hills, green valleys and beautiful coffee plantations.</p>
+      <ul>
+        <li>Araku Valley is a beautiful hill station in Andhra Pradesh.</li>
+        <li>It is famous for its green mountains, coffee plantations and pleasant climate.</li>
+        <li>It is a popular tourist destination known for its natural beauty and tribal culture. 😊</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img src="borra.jpg" alt="Borra Caves">
+      <h3>2. Borra Caves</h3>
+      <p class="tagline">Discover the hidden wonders beneath the hills.</p>
+      <p>Explore fascinating natural rock formations inside these famous caves.</p>
+      <ul>
+        <li>Explore natural rock formations</li>
+        <li>Enjoy cave scenery</li>
+        <li>Discover the surrounding hills</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img src="lambasingi.jpg" alt="Lambasingi">
+      <h3>3. Lambasingi</h3>
+      <p class="tagline">A refreshing getaway among misty hills.</p>
+      <p>Experience peaceful nature, green scenery and a cool climate.</p>
+      <ul>
+        <li>It is also known as the kashmir of andrapradesh</li>
+        <li>Lambasingi is a beautiful hill station in andhra pradesh</li>
+        <li>It is famous for it'scool climate, misty hills and green scenery</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img src="Wooden.jpg" alt="Wooden Bridge">
+      <h3>4. Wooden Bridge</h3>
+      <p class="tagline">A beautiful pathway surrounded by greenery.</p>
+      <p>Experience the charm of the wooden bridge and scenic natural beauty.</p>
+      <ul>
+        <li>It is surrounded by green trees and scenic coffee plantations.</li>
+        <li>Explore surrounding greenery</li>
+        <li>Capture beautiful photographs</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img src="Temple.jpg" alt="Modakondamma Temple">
+      <h3>5. Modakondamma Thalli Temple</h3>
+      <p class="tagline">A sacred place filled with faith and tradition.</p>
+      <p>Discover the cultural importance and traditional celebrations of this temple.</p>
+      <ul>
+        <li>Modakondamma Thalli Temple is a famous temple located in Paderu, Andhra Pradesh.</li>
+        <li>Experience traditional celebrations</li>
+        <li>Explore tribal heritage</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img src="Tarabu.jpg" alt="Tarabu Waterfalls">
+      <h3>6. Tarabu Waterfalls</h3>
+      <p class="tagline">A hidden paradise in the Eastern Ghats.</p>
+      <p>Discover beautiful waterfalls surrounded by forests and rocky hills.</p>
+      <ul>
+        <li>Tarabu Waterfalls is a beautiful natural attraction in the Eastern Ghats.</li>
+        <li>It is surrounded by lush green forests and rocky hills.</li>
+        <li>It is a peaceful place to enjoy the beauty of nature.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- LOCAL GUIDES -->
+
+<section id="guides" class="content-section">
+
+  <h2 class="section-title">Meet Our Local Tourist Guides</h2>
+
+  <p class="intro">
+    Connect with local guides who can help you explore the area.
+  </p>
+
+  <div class="guide-grid">
+
+    <article class="guide-card">
+      <h3>Guide 1 - Gagan</h3>
+      <p><b>Location:</b> Araku Valley,Borra caves,</p>
+      <p><b>Languages:</b> Telugu, English</p>
+      <p><b>Experience:</b> 3 Years</p>
+      <p><b>Contact:</b> 6301312765</p>
+      <div class="button-row">
+        <a class="btn" href="tel:6301312765">Contact Guide</a>
+        <button class="btn" onclick="bookGuide('Gagan')">Book Guide</button>
+      </div>
+    </article>
+
+    <article class="guide-card">
+      <h3>Guide 2 - Arjun</h3>
+      <p><b>Location:</b>lambasingi,wooden bridge </p>
+      <p><b>Languages:</b> Telugu, Hindi</p>
+      <p><b>Experience:</b> 4 Years</p>
+      <p><b>Contact:</b> 9876543211</p>
+      <div class="button-row">
+        <a class="btn" href="tel:9876543211">Contact Guide</a>
+        <button class="btn" onclick="bookGuide('Arjun')">Book Guide</button>
+      </div>
+    </article>
+
+    <article class="guide-card">
+      <h3>Guide 3 - Vijay</h3>
+      <p><b>Location:</b> Modhakondamma thalli temple,tarabu</p>
+      <p><b>Languages:</b> Telugu, English</p>
+      <p><b>Experience:</b> 2 Years</p>
+      <p><b>Contact:</b> 9876543212</p>
+      <div class="button-row">
+        <a class="btn" href="tel:9876543212">Contact Guide</a>
+        <button class="btn" onclick="bookGuide('Vijay')">Book Guide</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- FOOD -->
+
+<section id="food" class="content-section">
+
+  <h2 class="section-title">Traditional Local Food</h2>
+
+  <p class="intro">
+    Taste local favourites and discover regional cooking traditions.
+  </p>
+
+  <div class="card-grid">
+
+    <article class="card">
+      <img src="bamboo.jpg" alt="Bamboo Chicken">
+      <h3>Bamboo Chicken</h3>
+      <p>A regional specialty traditionally prepared inside bamboo.</p>
+<ul>
+<li>Grilled chicken</li>
+<li>Chicken mushroom</li>
+<li>Rice meals</li>
+</ul>
+    </article>
+
+    <article class="card">
+      <img src="ragi.jpg" alt="Ragi Sangati">
+      <h3>Ragi Sangati</h3>
+      <p>A traditional dish prepared using finger millet.</p>
+<ul>
+<li>Ragi roties</li>
+<li>Ragi malt</li>
+<li>ragi payasam</li>
+</ul>
+    </article>
+
+    <article class="card">
+      <img src="rajma.jpg" alt="Rajma">
+      <h3>Rajma Recipes</h3>
+      <p>Discover hearty food and local cooking styles.</p>
+<ul>
+<li>soya milk</li>
+<li>rajma masala curry</li>
+<li>millet sprout salad</li>
+</ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- VISITOR REGISTRATION -->
+
+<section id="registration" class="content-section">
+
+  <h2 class="section-title">Visitor Registration</h2>
+
+  <p class="intro">
+    Enter your details to register your visit.
+  </p>
+
+  <form class="form-card" id="visitorForm">
+
+    <div class="form-group">
+      <label for="fullName">Full Name</label>
+      <input id="fullName" type="text"
+        placeholder="Enter your name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input id="email" type="email"
+        placeholder="Enter your email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input id="phone" type="tel"
+        pattern="[0-9+\-\s]{10,15}"
+        placeholder="Enter phone number" required>
+    </div>
+
+    <div class="form-group">
+      <label for="destination">Select Destination</label>
+
+      <select id="destination" required>
+        <option value="">Choose destination</option>
+        <option>Araku Valley</option>
+        <option>Borra Caves</option>
+        <option>Lambasingi</option>
+        <option>Wooden Bridge</option>
+        <option>Modakondamma Thalli Temple</option>
+        <option>Tarabu Waterfalls</option>
+      </select>
+    </div>
+
+    <button class="btn" type="submit">Register Now</button>
+
+  </form>
+
+  <!-- REGISTRATION RECEIPT -->
+
+  <div id="receipt">
+    <h3>Registration Successful!</h3>
+    <p>Thank you for registering with Tribal Eco Tourism.</p>
+    <p><b>Name:</b> <span id="receiptName"></span></p>
+    <p><b>Email:</b> <span id="receiptEmail"></span></p>
+    <p><b>Phone:</b> <span id="receiptPhone"></span></p>
+    <p><b>Destination:</b> <span id="receiptDestination"></span></p>
+  </div>
+
+</section>
+
+<!-- TOURIST DASHBOARD - BELOW REGISTRATION -->
+
+<section id="dashboard" class="dashboard">
+
+  <h2 class="section-title">Tourist Registration Dashboard</h2>
+
+  <p class="intro">
+    Click on Total Tourists or any destination to view registered tourist details.
+  </p>
+
+  <div class="stats-grid" id="statsGrid">
+
+    <div class="stat-card" data-destination="ALL">
+      <h3>Total Tourists</h3>
+      <p id="totalCount">0</p>
+    </div>
+
+  </div>
+
+  <!-- TOURIST DETAILS TABLE -->
+
+  <div id="touristDetails">
+
+    <div class="details-header">
+      <h2 id="detailsTitle">Registered Tourists</h2>
+
+      <button class="close-btn" onclick="closeDetails()">
+        Close
+      </button>
+    </div>
+
+    <input
+      type="search"
+      id="searchTourist"
+      class="search-box"
+      placeholder="Search by name or phone..."
+      oninput="renderTourists()"
+    >
+
+    <div class="table-wrap">
+
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Destination</th>
+          </tr>
+        </thead>
+
+        <tbody id="touristTableBody"></tbody>
+      </table>
+
+    </div>
+
+    <p id="noTourists" style="display:none;text-align:center;">
+      No registered tourists found.
+    </p>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <p>Thank You For Visiting Tribal Eco Tourism</p>
+</footer>
+
+<script>
+
+// DESTINATIONS
+
+const destinations = [
+  "Araku Valley",
+  "Borra Caves",
+  "Lambasingi",
+  "Wooden Bridge",
+  "Modakondamma Thalli Temple",
+  "Tarabu Waterfalls"
+];
+
+// GET TOURIST DATA
+
+function getTourists() {
+  try {
+    return JSON.parse(localStorage.getItem("ecoTourists")) || [];
+  } catch (error) {
+    return [];
+  }
+}
+
+// SAVE TOURIST DATA
+
+function saveTourists(tourists) {
+  localStorage.setItem("ecoTourists", JSON.stringify(tourists));
+}
+
+// CREATE DASHBOARD
+
+function createDashboard() {
+
+  const tourists = getTourists();
+
+  document.getElementById("totalCount").textContent =
+    tourists.length;
+
+  const grid = document.getElementById("statsGrid");
+
+  // Remove existing destination cards
+
+  grid.querySelectorAll(".destination-stat").forEach(card => {
+    card.remove();
+  });
+
+  // Create destination cards
+
+  destinations.forEach(destination => {
+
+    const count = tourists.filter(
+      tourist => tourist.destination === destination
+    ).length;
+
+    const card = document.createElement("div");
+
+    card.className = "stat-card destination-stat";
+    card.dataset.destination = destination;
+
+    const heading = document.createElement("h3");
+    heading.textContent = destination;
+
+    const number = document.createElement("p");
+    number.textContent = count;
+
+    card.appendChild(heading);
+    card.appendChild(number);
+
+    grid.appendChild(card);
+
+  });
+
+}
+
+// CLICK DASHBOARD CARDS
+
+let selectedDestination = "ALL";
+
+document.getElementById("statsGrid").addEventListener("click", function(event) {
+
+  const card = event.target.closest(".stat-card");
+
+  if (!card) return;
+
+  selectedDestination = card.dataset.destination;
+
+  document.getElementById("detailsTitle").textContent =
+    selectedDestination === "ALL"
+      ? "All Registered Tourists"
+      : "Registered Tourists - " + selectedDestination;
+
+  document.getElementById("searchTourist").value = "";
+
+  document.getElementById("touristDetails").style.display = "block";
+
+  renderTourists();
+
+  document.getElementById("touristDetails").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
+});
+
+// DISPLAY REGISTERED TOURISTS
+
+function renderTourists() {
+
+  const tourists = getTourists();
+
+  const search = document.getElementById("searchTourist")
+    .value.toLowerCase().trim();
+
+  const filtered = tourists.filter(tourist => {
+
+    const destinationMatch =
+      selectedDestination === "ALL" ||
+      tourist.destination === selectedDestination;
+
+    const searchMatch =
+      tourist.name.toLowerCase().includes(search) ||
+      tourist.phone.toLowerCase().includes(search);
+
+    return destinationMatch && searchMatch;
+
+  });
+
+  const tbody = document.getElementById("touristTableBody");
+
+  tbody.replaceChildren();
+
+  document.getElementById("noTourists").style.display =
+    filtered.length === 0 ? "block" : "none";
+
+  filtered.forEach((tourist, index) => {
+
+    const row = document.createElement("tr");
+
+    const values = [
+      index + 1,
+      tourist.name,
+      tourist.email,
+      tourist.phone,
+      tourist.destination
+    ];
+
+    values.forEach(value => {
+
+      const cell = document.createElement("td");
+      cell.textContent = value;
+      row.appendChild(cell);
+
+    });
+
+    tbody.appendChild(row);
+
+  });
+
+}
+
+// CLOSE DETAILS
+
+function closeDetails() {
+  document.getElementById("touristDetails").style.display = "none";
+}
+
+// REGISTRATION FORM
+
+document.getElementById("visitorForm").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("fullName").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const destination = document.getElementById("destination").value;
+
+  if (!name || !email || !phone || !destination) {
+    alert("Please fill all the details.");
+    return;
+  }
+
+  const tourists = getTourists();
+
+  const newTourist = {
+    id: Date.now().toString(),
+    name: name,
+    email: email,
+    phone: phone,
+    destination: destination
+  };
+
+  tourists.push(newTourist);
+
+  try {
+    saveTourists(tourists);
+  } catch (error) {
+    alert("Unable to save registration. Browser storage may be full.");
+    return;
+  }
+
+  // SHOW RECEIPT
+
+  document.getElementById("receiptName").textContent = name;
+  document.getElementById("receiptEmail").textContent = email;
+  document.getElementById("receiptPhone").textContent = phone;
+  document.getElementById("receiptDestination").textContent = destination;
+
+  document.getElementById("receipt").style.display = "block";
+
+  // UPDATE DASHBOARD
+
+  createDashboard();
+
+  // CLEAR FORM
+
+  this.reset();
+
+  alert("Registration completed successfully!");
+
+  // SHOW RECEIPT
+
+  document.getElementById("receipt").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+
+});
+
+// GUIDE BOOKING
+
+function bookGuide(guideName) {
+  alert(guideName + " has been booked successfully!");
+}
+
+// LOAD DASHBOARD WHEN WEBSITE OPENS
+
+createDashboard();
+
+</script>
+
+</body>
+</html>
